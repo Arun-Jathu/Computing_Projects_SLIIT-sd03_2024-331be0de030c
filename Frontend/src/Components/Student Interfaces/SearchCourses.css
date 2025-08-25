@@ -1,0 +1,128 @@
+.search-courses {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.main-content4 {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.search-courses-container2 {
+  width: 100%;
+  max-width: 1200px; 
+  padding: 20px;
+  background-color: #2c2c2c;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.heading {
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #e0e0e0;
+  text-align: center;
+}
+
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-input2 {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: #444;
+  color: #ffffff;
+  font-size: 18px;
+  box-sizing: border-box; /* Ensures padding is included in width */
+}
+
+.search-input2::placeholder {
+  color: #aaaaaa;
+}
+
+.search-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-left: 10px;
+}
+
+.search-button:hover {
+  background-color: #45a049;
+}
+
+/* Course card styling */
+.course-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.course-card2 {
+  background-color: #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  width: calc(33.333% - 20px);
+  color: #ffffff;
+  transition: transform 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+}
+
+.course-description {
+  margin-bottom: 15px;
+  color: #cccccc;
+}
+
+.request-enrollment-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.request-enrollment-button:hover {
+  background-color: #45a049;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .course-card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 576px) {
+  .course-card {
+    width: 100%;
+  }
+}

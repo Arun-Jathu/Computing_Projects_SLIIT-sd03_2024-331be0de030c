@@ -1,0 +1,118 @@
+/* Home_Student.css */
+
+.student-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background-color: #444;
+  }
+  
+  .sidebar {
+    width: 250px;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .profile-img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+  }
+  
+  .nav-menu {
+    width: 100%;
+  }
+  
+  .nav-menu ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .nav-menu li {
+    margin: 10px 0;
+  }
+  
+  .nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 4px;
+  }
+  
+  .nav-menu a.active,
+  .nav-menu a:hover {
+    background-color: #4CAF50;
+  }
+  
+  .main-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+  }
+  
+  .welcome-section {
+    text-align: center;
+  }
+  
+  .welcome-section h1 {
+    margin-bottom: 20px;
+  }
+  
+  .progress-overview,
+  .upcoming-deadlines,
+  .enrolled-courses {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .enrolled-courses ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .enrolled-courses li {
+    margin: 10px 0;
+  }
+  
+  .enrolled-courses a {
+    color: #4CAF50;
+    text-decoration: none;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+  }
+  
+  .username-link {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 16px;
+}
+
+.username-link a {
+  text-decoration: none;
+  color: #007bff; /* Adjust color as needed */
+}
+
+.username-link a:hover {
+  text-decoration: underline;
+}

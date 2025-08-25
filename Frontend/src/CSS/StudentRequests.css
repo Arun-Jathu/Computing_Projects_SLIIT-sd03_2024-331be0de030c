@@ -1,0 +1,83 @@
+.student-requests-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.main-content222 {
+  display: flex;
+  justify-content: center;  /* Center horizontally */
+  align-items: center;      /* Center vertically */
+  flex-grow: 1;             /* Ensures the main content takes up available vertical space */
+}
+
+.requests-container {
+  background-color: #2c2c2c;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow for a bit of depth */
+}
+
+.heading {
+  margin-top: 0;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.request-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.request-item {
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.request-item p {
+  margin: 5px 0;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.accept-button,
+.decline-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.accept-button:hover,
+.decline-button:hover {
+  background-color: #45a049;
+}
+
+.decline-button {
+  background-color: #f44336;
+}
+
+.decline-button:hover {
+  background-color: #e53935;
+}
+
+footer {
+  background-color: #2c2c2c;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}

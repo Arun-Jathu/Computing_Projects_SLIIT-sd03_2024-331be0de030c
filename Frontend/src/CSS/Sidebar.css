@@ -1,0 +1,168 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.sidebar {
+  background-color: #2a2a2a;
+  color: #fff;
+  height: 60px; 
+  padding: 0 20px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 98%; /* Make sidebar stretch across the screen */
+}
+
+
+.app-name {
+  display: flex;
+  align-items: center;
+}
+
+.app-name .Logo {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.nav-sections {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.nav-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+.nav-menu li {
+  margin: 0 15px; 
+}
+
+.nav-menu a,
+.nav-menu button {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: block;
+  text-align: center;
+  border-radius: 5px;
+  background: none;
+  border: none;
+  transition: background-color 0.3s, transform 0.3s;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.nav-menu a:hover,
+.nav-menu button:hover {
+  background-color: #3e8e41;
+  transform: scale(1.05);
+}
+
+.nav-menu a.active {
+  background-color: #3e8e41;
+  font-weight: bold;
+  transform: scale(1.05);
+}
+
+.nav-menu a::before,
+.nav-menu button::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px; 
+  height: 2px;
+  background: #3e8e41;
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+
+.nav-menu a:hover::before,
+.nav-menu button:hover::before {
+  transform: scaleX(1);
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+}
+
+.profile-img {
+  border-radius: 50%;
+  margin-right: 15px; 
+  height: 50px;
+  width: 50px;
+  border: 2px solid #3e8e41;
+}
+
+.profile-section h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #ffffff;
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 250px;
+    background-color: #f4f4f4; /* Adjust as needed */
+  }
+  
+  .app-name {
+    padding: 20px;
+    background-color: #4CAF50; /* Your primary color */
+    color: white;
+    text-align: center;
+  }
+  
+  .nav-menu ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .nav-menu li {
+    margin: 15px 0;
+  }
+  
+  .nav-menu .active {
+    font-weight: bold;
+  }
+  
+  .profile-section {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+  }
+  
+  .profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* Makes the image round */
+    margin-right: 10px;
+  }
+  
+  .profile-section h3 {
+    margin: 0;
+    color: #333; /* Adjust as needed */
+    cursor: pointer; /* Indicates it's clickable */
+  }
+  
+}

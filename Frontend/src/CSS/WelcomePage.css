@@ -1,0 +1,145 @@
+.welcome-page {
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: #1c1c1c;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    background-color: #333;
+    padding: 1em 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-name {
+    margin-left: 1em;
+    font-size: 1.5em;
+    color: #fff;
+}
+
+.nav-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 1em;
+    color: #fff;
+    cursor: pointer;
+}
+
+.main-content {
+    padding: 2em;
+    flex: 1;
+    display: block;
+    text-align: center; 
+}
+
+.main-content h1 {
+    margin-top: 0;
+    font-size: 2em;
+}
+
+.main-content p {
+    font-size: 1.2em;
+}
+
+.slider5 {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 2em;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    transition: opacity 1s;
+}
+
+.slide img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.info-sections {
+    display: flex;
+    justify-content: center;  
+    margin-top: 2em;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    background-color: #2c2c2c;
+    padding: 1em;
+    border-radius: 10px;
+    width: 45%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 1em;
+}
+
+.info-box h2 {
+    font-size: 1.5em;
+}
+
+.info-box p {
+    text-align: left;
+}
+
+.info-box ul {
+    list-style-type: disc;
+    margin-left: 1em;
+    text-align: left;
+}
+
+.info-box button {
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.info-box button a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.student-image-container {
+    margin: 1em 0;
+    display: flex;
+    justify-content: center;
+}
+
+.student-image {
+    width: 150px;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    width: 100%;
+    position: relative;
+}

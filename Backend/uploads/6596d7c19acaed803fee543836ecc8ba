@@ -1,0 +1,5 @@
+question_text,correct_answer,difficulty,subject,subtopic,answer_1,answer_2,answer_3,answer_4
+What is the capital of France?,Paris,Easy,Maths,Algebra,Paris,London,Rome,Berlin
+What is 2 + 2?,4,Easy,Maths,Algebra,3,4,5,6
+What is the boiling point of water?,100°C,Medium,Maths,Algebra,90°C,100°C,110°C,120°C
+Who wrote 'To Kill a Mockingbird'?,Harper Lee,Hard,Maths,Algebra,Mark Twain,Harper Lee,F. Scott Fitzgerald,Ernest Hemingway

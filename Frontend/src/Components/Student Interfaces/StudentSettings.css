@@ -1,0 +1,94 @@
+/* Ensure the root and body elements take the full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container for student settings */
+.student-settings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: #444;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  height: 100vh; /* 100% of the viewport height */
+}
+
+/* Header styles */
+.student-settings h1 {
+  color: #4CAF50;
+  margin-bottom: 75px;
+}
+
+/* User details container */
+.user-details {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 100%;
+  max-width: 1000px;
+  max-height: 500px;
+  color: #e0e0e0;
+  position: relative;
+}
+
+/* Cover photo section */
+.cover-photo {
+  width: 100%;
+  height: 200px;
+  background-color: #45a049;
+  position: absolute; /* Positioned within .user-details */
+  top: 0;
+  left: 0;
+  z-index: 0; /* Stay behind the profile picture */
+  background-size: cover; /* Ensure the image scales properly */
+  background-position: center;
+  background-repeat: no-repeat; /* Prevent tiling */
+  border-radius: 10px 10px 0 0; /* Rounded top corners */
+}
+
+/* Profile picture container */
+.profile-picture {
+  position: absolute;
+  bottom: -75px; /* Position the profile picture below the cover photo */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1; /* Ensure the profile picture is on top */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center-align the image and button */
+}
+
+/* Profile picture image styles */
+.profile-picture img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #4CAF50;
+  margin-bottom: 10px;
+}
+
+/* Edit profile button styles */
+.edit-profile-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px; /* Space between profile picture and button */
+  margin-left: 0; /* Remove left margin */
+  text-align: center; /* Center align the button */
+  position: relative; /* Ensure it's positioned in relation to the profile picture */
+}
+
+.edit-profile-btn:hover {
+  background-color: #45a049;
+}

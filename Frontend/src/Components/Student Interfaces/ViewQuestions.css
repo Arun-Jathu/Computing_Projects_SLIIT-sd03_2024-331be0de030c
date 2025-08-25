@@ -1,0 +1,30 @@
+.view-questions {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #838282;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .view-questions h2 {
+    text-align: center;
+    color: #333;
+  }
+  
+  .question-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .question-item {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  
+  .question-item:last-child {
+    border-bottom: none;
+  }
+  

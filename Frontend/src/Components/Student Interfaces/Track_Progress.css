@@ -1,0 +1,206 @@
+/* Track_Progress.css */
+
+.main {
+  background-color: #2a2a2a;
+  color: #fff;
+  padding: 20px;
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 30px;
+  color: #fff;
+  margin-left: 30px;
+  font-family: "Baskervville SC", serif;
+}
+
+.charts-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+  font-family: "Raleway", sans-serif;
+  font-size: 15px;
+  margin-top: 30px;
+}
+
+.chart {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.chart h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.pie-chart-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+  font-size: 15px;
+
+}
+
+.active-pie-chart {
+  margin-bottom: 20px;
+}
+
+.inactive-pie-charts {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  
+}
+
+.inactive-pie-chart {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.inactive-pie-chart h3 {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.inactive-pie-chart.active {
+  transform: scale(1.2);
+}
+
+.highlight-box {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 13px;
+  width: 120px; 
+  height: 20px; 
+  line-height: 20px;
+  text-align: center;
+  text-transform: uppercase; 
+}
+
+.fail {
+  background-color: #ff0800; 
+}
+
+.pass {
+  background-color: #12DDE0; 
+}
+
+.credit {
+  background-color: #12DDE0; 
+}
+
+.distinction {
+  background-color: #12DDE0; 
+}
+
+.distinction+{
+  background-color: #12DDE0; 
+}
+
+.ungraded{
+  background-color: #676767; 
+}
+
+.downloadButton {
+  background-color: #5008ae; 
+  color: white;              
+  padding: 15px 30px 15px 30px;  
+  margin-right: 20px;     
+  font-size: 13px;          
+  font-weight: bold;        
+  border: none;             
+  border-radius: 10px;      
+  cursor: pointer;          
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  background: linear-gradient(145deg, #4e1982, #7f48ce); 
+  transition: background-color 0.3s ease; 
+}
+
+.downloadButton:hover {
+  background: linear-gradient(145deg, #661dcc, #5b1a9c); 
+}
+
+
+.marks-container {
+  background-color: #333;
+  padding: 20px;
+  padding-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: "Raleway", sans-serif;
+}
+
+.marks-container h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+thead {
+  background-color: #444;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #555;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #666;
+}
+
+tbody tr:hover {
+  background-color: #777;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .charts-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chart {
+    width: 90%;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+}
+

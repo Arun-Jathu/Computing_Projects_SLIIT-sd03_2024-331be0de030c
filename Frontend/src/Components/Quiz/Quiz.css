@@ -1,0 +1,114 @@
+/* General styles for the quiz container */
+.quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Timer display */
+.timer {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff0000; /* Red color for urgency */
+  margin-bottom: 20px;
+}
+
+/* Question and answer section */
+.question-container {
+  margin-bottom: 20px;
+}
+
+.question-container p {
+  font-size: 18px;
+}
+
+/* Base style for answer buttons */
+.answer-button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  color: #333; /* Default text color */
+  text-align: left;
+  position: relative;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s; /* Smooth transition */
+  box-shadow: 0 0 5px rgba(0,0,0,0.2); /* Add shadow for better contrast */
+}
+
+/* Style for the answer button when selected */
+.answer-button.selected {
+  background-color: #FFFF00; /* Yellow background when selected */
+  color: darkgreen; /* Text color when selected */
+  font-size: medium; /* Increase font size when selected */
+  border: 2px solid darkgreen; /* Border to highlight selection */
+  position: relative; /* To place icon inside */
+}
+
+.answer-button.selected::after {
+  content: '✓'; /* Checkmark icon */
+  color: darkgreen;
+  font-size: 20px;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Hover effect for answer buttons */
+.answer-button:hover {
+  background-color: #00d5ff; /* Light blue background on hover */
+  color: #620707; /* Darker text color on hover */
+  border: 2px solid #00adb3; /* Border on hover */
+}
+
+/* Style for the radio button inside the answer button */
+.answer-button input[type="radio"] {
+  margin-right: 10px; /* Spacing between radio button and text */
+  vertical-align: middle; /* Align radio button with text */
+}
+
+/* Navigation buttons styling */
+.navigation-buttons {
+  margin-top: 20px;
+}
+
+.nav-button,
+.submit-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #00d5ff;
+  color: #620707;
+  transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover */
+  box-shadow: 0 0 5px rgba(0,0,0,0.2); /* Add shadow for better contrast */
+}
+
+.nav-button:hover,
+.submit-button:hover {
+  background-color: #00adb3; /* Darker blue for hover */
+  color: #620707; /* Darker text color on hover */
+}
+
+.submit-button:disabled {
+  background-color: #ddd; /* Gray background for disabled state */
+  color: #333; /* Darker text color for disabled state */
+  cursor: not-allowed; /* Change cursor to indicate disabled */
+}
+
+/* Additional focus style for accessibility 
+.answer-button:focus,
+.nav-button:focus,
+.submit-button:focus {
+  outline: 3px solid #ff0000; /* Red outline for focus 
+  outline-offset: 2px;
+  background-color: #ffffcc; /* Light background color for better visibility 
+}
+*/

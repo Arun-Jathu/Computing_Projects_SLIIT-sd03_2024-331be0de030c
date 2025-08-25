@@ -1,0 +1,461 @@
+@import './Shared.css';
+
+.AddQuestion {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; 
+}
+
+.AddQuestion .content {
+  display: flex;
+  flex: 1; 
+  margin-left: 14vw; 
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.AddQuestion .creation-box {
+  background-color: #444;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align items to start */
+  justify-content: flex-start;
+  width: 80%; 
+  max-width: 1290px; 
+  height: calc(100vh - 14.5vh); 
+  margin-top: 2.5vh;
+  box-sizing: border-box;
+  margin-left: 3.2vh;
+  position: relative; /* Allow positioning elements inside */
+}
+
+.AddQuestion .creation-box-header {
+  display: flex;
+  justify-content: space-between; /* Ensure space between title and toggle */
+  align-items: center;
+  width: 100%; /* Ensure full width for proper alignment */
+  margin-bottom: 20px;
+}
+
+.AddQuestion .creation-box h1 {
+  margin: 0; /* Remove default margin for better alignment */
+}
+
+.AddQuestion .mode-toggle {
+  justify-content: flex-end;
+  align-items: center;
+  margin-left: auto; /* Align to the right */
+}
+
+.AddQuestion .form-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  background-color: #333;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  align-items: center;
+  max-height: 1400px;
+  min-height: 500px;
+  margin-left: 20px; /* Add margin-left to move the form to the right */
+}
+
+
+.AddQuestion .form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.AddQuestion .form-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.AddQuestion .form-column label {
+  display: flex;
+  flex-direction: column;
+}
+
+.AddQuestion .form-container label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #e0e0e0;
+}
+
+.AddQuestion .form-container input,
+.AddQuestion .form-container select,
+.AddQuestion .form-container textarea {
+  width: 100%;
+  padding: 0.8vh;
+  margin-top: 4px;
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 0.875rem;
+}
+
+.AddQuestion .form-container textarea {
+  resize: none;
+  height: 120px;
+  margin-bottom: 10px;
+}
+
+.AddQuestion .form-container button {
+  padding: 8px 16px;
+  display: block;
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.AddQuestion .form-container button:hover {
+  background-color: #45a049;
+}
+
+.AddQuestion .form-container .form-group input:focus,
+.AddQuestion .form-container .form-group select:focus,
+.AddQuestion .form-container .form-group textarea:focus {
+  border-color: #4CAF50;
+}
+
+@media (max-width: 768px) {
+  .AddQuestion {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .AddQuestion .content {
+    margin-left: 0;
+    width: 100%;
+    padding: 10px;
+  }
+
+  .AddQuestion .creation-box {
+    width: 100%;
+    margin-top: 20px;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .AddQuestion .form-row {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .AddQuestion .form-column {
+    width: 100%;
+  }
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup p {
+  font-size: 16px; 
+  margin-bottom: 20px;
+  color: black;
+}
+
+.popup div {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.popup button {
+  padding: 12px 25px;
+  background-color: #4CAF50; 
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px; 
+  transition: background-color 0.3s ease, transform 0.3s ease; 
+}
+
+.popup button:hover {
+  background-color: #45a049; 
+  transform: scale(1.05); 
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+}
+
+.modal-content {
+  background-color: #444; 
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  max-width: 800px; 
+  width: 90%; 
+  margin: auto; 
+  overflow: hidden; 
+}
+
+.toggle-container {
+  display: flex;
+  justify-content: space-between; /* Adds equal space between toggle buttons */
+  align-items: center; /* Aligns buttons vertically */
+  position: relative;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #98faa7b8, #3b4049);
+  overflow: hidden;
+  width: 340px;
+  height: 50px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); 
+  margin-left: 900px;
+  margin-top: -35px;
+  margin-bottom: 15px;
+}
+
+.toggle-button {
+  flex: 1;
+  margin: 0 5px; /* Add horizontal space between buttons */
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 0;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.toggle-button.active {
+  color: #222;
+  transform: scale(1.1); 
+}
+
+.toggle-button:hover {
+  color: #f0f0f0;
+}
+
+.slider {
+  position: absolute;
+  height: 5px;
+  top: 0;
+  bottom: 0;
+  width: 33.33%;
+  background: black;
+  transition: left 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+  border-radius: 30px; 
+}
+.ai-question-generation {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.ai-question-generation label {
+  font-size: 1rem;
+  color: #e0e0e0;
+}
+
+.ai-question-generation select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 4px;
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 0.875rem;
+}
+
+.ai-question-generation button {
+  padding: 10px;
+  width: 150px;
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.ai-question-generation button:hover {
+  background-color: #45a049;
+}
+
+/* Layout before generating question */
+.ai-question-generation .form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.ai-question-generation .form-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Question and answers layout after click */
+.ai-question-generation .generated-question-container {
+  margin-top: 1.5rem;
+}
+
+.ai-question-generation .generated-question-container p {
+  font-size: 1rem;
+  color: #e0e0e0;
+}
+
+.ai-question-generation .question-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ai-question-generation ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  list-style-type: none;
+  padding: 0;
+}
+
+.ai-question-generation ul li {
+  flex: 1;
+  background-color: #222;
+  color: #fff;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* Buttons for Save and Reject */
+.ai-question-generation .button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.ai-question-generation .button-group button {
+  width: 48%;
+  padding: 10px;
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ai-question-generation .button-group button:hover {
+  background-color: #45a049;
+}
+
+.ai-question-generation .button-group button.reject {
+  background-color: #f44336;
+}
+
+.ai-question-generation .button-group button.reject:hover {
+  background-color: #e53935;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .ai-question-generation .form-row {
+    flex-direction: column;
+  }
+
+  .ai-question-generation ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .ai-question-generation .button-group {
+    flex-direction: column;
+  }
+
+  .ai-question-generation .button-group button {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+.ai-question-generation ol {
+  list-style-position: inside; /* Ensures numbering is inside the list box */
+  padding-left: 0;
+  margin: 10px 0;
+}
+
+.ai-question-generation li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #fff;
+}
+

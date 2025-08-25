@@ -1,0 +1,53 @@
+.quiz-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #2a2a2a;
+    font-family: Arial, sans-serif;
+}
+
+.quiz-result h1 {
+    font-size: 2rem;
+    color: #d4cece;
+    margin-bottom: 20px;
+}
+
+.quiz-result p {
+    font-size: 1.2rem;
+    color: #dedede;
+    margin: 10px 0;
+}
+
+.quiz-result .percentage {
+    font-size: 1.5rem;
+    color: #45a049;
+    font-weight: bold;
+}
+
+.quiz-result button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #28A745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.quiz-result button:hover {
+    background-color: #21db4d;
+}
+
+.quiz-result button:focus {
+    outline: none;
+}
+
+.chart-container {
+    width: 300px;
+    height: 300px;
+    margin: 20px 0;
+}

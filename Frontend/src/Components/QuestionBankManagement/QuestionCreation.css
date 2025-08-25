@@ -1,0 +1,97 @@
+.question-creation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin-left: 14vw; 
+  width: calc(100vw - 14vw); 
+  max-width: 100%; 
+  overflow-x: hidden; 
+  box-sizing: border-box; 
+  height: calc(100vh - 50px);
+}
+
+.question-creation .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box; 
+  margin-left: 0;
+  height: 100%; 
+}
+
+.question-creation .form-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px; 
+  padding: 20px;
+  background-color: #333; 
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  overflow-x: hidden;
+  flex-grow: 1; 
+  height: 100%; 
+  margin-top: 10.3vh;
+}
+
+
+.question-creation .form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-grow: 1; 
+}
+
+
+.question-creation .form-column {
+  flex: 1;
+  min-width: 0; 
+}
+
+
+
+.question-creation .form-container label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #e0e0e0;
+}
+
+.question-creation .form-container input,
+.question-creation .form-container select,
+.question-creation .form-container textarea {
+  width: 100%;
+  padding: 0.3vh;
+  margin-top: 5px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  box-sizing: border-box; 
+  background-color: #222; 
+  color: #fff; 
+  font-size: 0.875rem; 
+}
+
+
+.question-creation .form-container textarea {
+  height: 94px;
+  resize: none;
+}
+
+.question-creation .form-container button {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 8px 16px; 
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+}
+
+.question-creation .form-container button:hover {
+  background-color: #218838; 
+}

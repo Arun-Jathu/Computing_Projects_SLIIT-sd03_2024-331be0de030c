@@ -1,0 +1,238 @@
+
+.main {
+  background-color: #2a2a2a;
+  color: #fff;
+  padding: 20px;
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 30x;
+  color: #fff;
+  font-weight: 300;
+  font-family: "Raleway", sans-serif;
+}
+
+.searchbox-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.searchbox-container input[type="text"] {
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  width: 250px;
+  margin-right: 10px;
+}
+
+.searchbox-container button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.searchbox-container button:hover
+{
+  background-color: #2d9332; 
+}
+
+.student-details-container {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  min-height: 190px; 
+
+}
+
+.student-details h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.student-details p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.view-progress-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #4caf50; 
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.3s ease;
+}
+
+.view-progress-btn:hover {
+  background-color: #2d9332; 
+}
+
+.error-statement {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  color: red;
+}
+
+.highlight-box {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 13px;
+  width: 120px; 
+  height: 20px; 
+  line-height: 20px;
+  text-align: center;
+  text-transform: uppercase; 
+}
+
+.fail {
+  background-color: #ff0800; 
+}
+
+.pass {
+  background-color: #12DDE0; 
+}
+
+.credit {
+  background-color: #12DDE0; 
+}
+
+.distinction {
+  background-color: #12DDE0; 
+}
+
+.distinction+{
+  background-color: #12DDE0; 
+}
+
+.ungraded{
+  background-color: #676767; 
+}
+
+.downloadTeacherButton {
+  background-color: #5008ae; 
+  color: white;              
+  padding: 15px 30px 15px 30px;  
+  margin: 0px 20px 20px 20px;     
+  font-size: 13px;          
+  font-weight: bold;        
+  border: none;             
+  border-radius: 10px;      
+  cursor: pointer;          
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  background: linear-gradient(145deg, #4e1982, #7f48ce); 
+  transition: background-color 0.3s ease; 
+}
+
+.downloadTeacherButton:hover {
+  background: linear-gradient(145deg, #661dcc, #5b1a9c); 
+}
+
+/* Table styling */
+.table-container {
+  background-color: #333;
+  padding: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  margin-bottom: 100px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: "Raleway", sans-serif;
+}
+
+
+.table-container h2 
+{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.wrap {
+  max-height: 300px;  
+  overflow-y: auto;   
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+thead {
+  background-color: #444;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #555;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #666;
+}
+
+tbody tr:hover {
+  background-color: #777;
+  cursor: pointer;
+}
+
+/*custom scroll bar */
+.wrap::-webkit-scrollbar {
+  width: 8px;
+}
+
+.wrap::-webkit-scrollbar-thumb {
+  background: #f3f5f3;
+  border-radius: 10px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .searchbox-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .searchbox-container input[type="text"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .table-container table {
+    font-size: 0.9rem;
+  }
+}

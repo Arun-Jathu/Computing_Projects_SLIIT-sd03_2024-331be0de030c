@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.5.0",
+    "@testing-library/react": "^16.0.1"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^2.8.1",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "install": "^0.13.0",
+    "jspdf": "^2.5.2",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^3.3.2",
+    "npm": "^10.8.3",
+    "openai": "^4.66.1",
+    "papaparse": "^5.4.1",
+    "xlsx": "^0.18.5",
+    "@mui/x-charts": "^7.19.0",
+    "react-router-dom": "^6.26.2"
+  }
+
+  
+}
